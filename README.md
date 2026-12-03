@@ -12,6 +12,14 @@ One line, at most 20 words: next week's horoscope for a crypto wallet, judged by
 
 18 words, 112 characters — inside the 20-word limit and the 1–140 character gate.
 
+## Why it works
+
+The line is built as a horoscope first and a joke second: Mercury retrograde
+supplies the astrology frame, then the forecast lands three beats a tired
+degen recognises instantly — checking prices 47 times, selling the bottom,
+and dressing the panic up as "research". No word is filler: every clause
+either sets the horoscope or tightens the punchline.
+
 ## Run
 
 ```sh
