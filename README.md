@@ -8,15 +8,15 @@ One line, at most 20 words: next week's horoscope for a crypto wallet, judged by
 
 ## Entry
 
-> Mercury retrogrades into your portfolio: next week you check prices 47 times, sell the bottom, call it research.
+> Mercury retrogrades into your wallet: next week you check the chart 47 times, panic-sell the bottom, and call it research.
 
-18 words, 112 characters — inside the 20-word limit and the 1–140 character gate.
+20 words, 122 characters — inside the 20-word limit and the 1–140 character gate.
 
 ## Why it works
 
 The line is built as a horoscope first and a joke second: Mercury retrograde
 supplies the astrology frame, then the forecast lands three beats a tired
-degen recognises instantly — checking prices 47 times, selling the bottom,
+degen recognises instantly — checking the chart 47 times, panic-selling the bottom,
 and dressing the panic up as "research". No word is filler: every clause
 either sets the horoscope or tightens the punchline.
 

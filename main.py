@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Wallet Horoscopes for Next Week — make.fun entry.
 
-Writes one horoscope line (18 words, 112 characters) to /output/entry.txt.
+Writes one horoscope line (20 words, 122 characters) to /output/entry.txt.
 Deterministic, standard library only, no network access.
 """
 
 import os
 
 ENTRY = (
-    "Mercury retrogrades into your portfolio: next week you check "
-    "prices 47 times, sell the bottom, call it research."
+    "Mercury retrogrades into your wallet: next week you check "
+    "the chart 47 times, panic-sell the bottom, and call it research."
 )
 
 
